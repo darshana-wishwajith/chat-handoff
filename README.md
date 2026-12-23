@@ -1,8 +1,16 @@
 # Chat Handoff
 
-![Chat Handoff popup with the words: Continue your chat in another account or AI](docs/cover.png)
+![Chat Handoff: change the AI, keep the chat](docs/cover.png)
 
 A free, open source Chrome extension that carries your chats, files and memory between Claude, ChatGPT and Gemini.
+
+## Screenshots
+
+Shown with sample data.
+
+| Handoff | Files and shared memory | Settings |
+|---|---|---|
+| <img src="docs/screenshots/handoff.png" width="260" alt="Saved chat and generated handoff"> | <img src="docs/screenshots/memory.png" width="260" alt="Saved files and shared memory list"> | <img src="docs/screenshots/settings.png" width="260" alt="Settings for message count and API keys"> |
 
 ## Features
 - Saves the chats you open on the three sites in your browser
