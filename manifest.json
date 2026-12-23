@@ -1,9 +1,12 @@
 {
   "manifest_version": 3,
   "name": "Chat Handoff",
-  "version": "3.3.0",
-  "description": "Save chats from Claude, ChatGPT and Gemini, build a handoff summary (no API or AI), and continue in another account.",
-  "permissions": ["storage", "unlimitedStorage", "activeTab"],
+  "version": "3.4.0",
+  "description": "Carry chats, files and memory between Claude, ChatGPT and Gemini.",
+  "permissions": [
+    "storage",
+    "unlimitedStorage"
+  ],
   "host_permissions": [
     "https://claude.ai/*",
     "https://chatgpt.com/*",
@@ -13,8 +16,19 @@
     "https://api.openai.com/*",
     "https://generativelanguage.googleapis.com/*"
   ],
-  "background": { "service_worker": "background.js" },
-  "action": { "default_popup": "popup.html", "default_title": "Chat Handoff" },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Chat Handoff",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
   "content_scripts": [
     {
       "matches": [
@@ -23,8 +37,16 @@
         "https://chat.openai.com/*",
         "https://gemini.google.com/*"
       ],
-      "js": ["content.js"],
+      "js": [
+        "content.js"
+      ],
       "run_at": "document_idle"
     }
-  ]
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
 }
